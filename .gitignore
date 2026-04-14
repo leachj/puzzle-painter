@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.obj
+PuzzlePainter
+Debug/
+
+# Windows build artifacts
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.ncb
+*.suo
+*.user
+mt.dep
+BuildLog.htm
+*.manifest
+*.manifest.res
+*.idb
+
+# Windows libraries (not needed on macOS)
+lib/*.lib
+
+# macOS
+.DS_Store
+
+# IDE
+.vs/
+.vscode/
